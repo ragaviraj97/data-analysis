@@ -1,3 +1,3 @@
 # data-analysis
 
-Iam student of mca data science
+Aspiring Data Analyst
